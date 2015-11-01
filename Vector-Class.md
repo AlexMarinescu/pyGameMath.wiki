@@ -11,6 +11,7 @@
 * Equal boolean test (==)
 
 **Special cases:**
+* lerp (linear interpolation ebtween two vectors)
 * cross (Cross product for 3D vectors only)
 * reflect (reflect a 3D vector)
 * refract (refract a 3D vector)
@@ -117,3 +118,22 @@ They have to be the same size vectors in order for the operators to work.
 
 **Function usage:**
 Inside the vector classes most functions have two declartion, regular function name and with a "i_" in front of it. For example, the normalize function is declared as "normalize" and "i_normalize", the former will return a new normalized vector, the latter will normalize the vector in its place. So any function with "i_" in front of the function name will do the changes in place without returning a new vector.
+
+Example:
+	
+	from gem import vector
+
+	vectorA = vector.Vector(3, data[2.0, 4.0, 8.0])
+
+	# Till will clone vectorA to vectorB
+	vectorB = vectorA.clone()
+
+	# Normalize vectorA
+	vectorN = vectorA.normalize()
+
+	# Normalize vectorB in-place, same result as vectorN
+	vectorB.i_normalize()
+
+	#Output:
+	# vectorN = 0.218218, 0.436436, 0.872872
+	# vectorB = 0.218218, 0.436436, 0.872872
