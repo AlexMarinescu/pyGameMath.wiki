@@ -1,4 +1,4 @@
-![Logo](https://raw.github.com/AlexMarinescu/pyGameMath/master/pyGameMathLogo.png)
+![Logo](https://raw.github.com/AlexMarinescu/pyGameMath/master/data/pyGameMathLogo.png)
 
 ***
 
