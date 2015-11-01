@@ -81,3 +81,39 @@ It is a 1D, 2D, ... , ND Vector class. However, some functions only apply for ce
     # VectorC: 1.0, 1.0, 1.0
     # VectorD: 0.0, 0.0, 0.0
     # VectorE: 5.0, 6.0, 9.0
+
+**Operators usage:**
+They have to be the same size vectors in order for the operators to work.
+
+	from gem import vector
+
+	vectorA = vector.Vector(3, data=[5.0, 3.0, 8.0])
+	vectorB = vector.Vector(3, data=[1.0, 4.0, 5.0])
+
+	vectorAaddB = vectorA + vectorB
+
+	vectorAsubB = vectorA - vectorB
+
+	vectorAMulScalar = vectorA * 2.0
+
+	vectorBDivScalar = vectorB / 3.0
+
+	vectorANeg = -vectorA
+
+	vectorAdotB = vectorA.dot(vectorB)
+
+	# Since we are using 3D vectors here we can use the cross product
+	vectorAcrossB = vector.cross(vectorA, vectorB)
+
+	# Output:
+	# VectorAaddB = 6.0, 7.0, 13.0
+	# VectorAsubB = 4.0, -1.0, 3.0
+	# VectorAMulScalar = 10.0, 6.0, 16.0
+	# VectorBDivScalar = 0.33333, 1.33333, 1.66666
+	# VectorANeg = -5.0, -3.0, -8.0
+
+	# vectorAdotB = 57 (This returns a scalar)
+	# vectorAcrossB = -17, -17, 17
+
+**Function usage:**
+Inside the vector classes most functions have two declartion, regular function name and with a "i_" in front of it. For example, the normalize function is declared as "normalize" and "i_normalize", the former will return a new normalized vector, the latter will normalize the vector in its place. So any function with "i_" in front of the function name will do the changes in place without returning a new vector.
