@@ -52,12 +52,12 @@ This is similar to GLSL and will work with 3D or 4D vectors. Returns a 2D or 3D 
 **Identities:**
 
 These are only for 3D vectors.
-* right()
-* left()
-* front()
-* back()
-* up()
-* down()
+* right() (Returns [1.0, 0.0, 0.0])
+* left() (Returns [-1.0, 0.0, 0.0])
+* front() (Returns [0.0, 0.0, -1.0])
+* back() (Returns [0.0, 0.0, 1.0])
+* up() (Returns [0.0, 1.0, 0.0])
+* down() (Returns [0.0, -1.0, 0.0])
 
 
 ## Examples:
@@ -139,4 +139,3 @@ Example:
 	#Output:
 	# vectorN = 0.218218, 0.436436, 0.872872
 	# vectorB = 0.218218, 0.436436, 0.872872
-
