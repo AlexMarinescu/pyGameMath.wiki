@@ -119,7 +119,7 @@ They have to be the same size vectors in order for the operators to work.
 	# vectorAcrossB = -17, -17, 17
 
 **Function usage:**
-Inside the vector classes most functions have two declartion, regular function name and with a "i_" in front of it. For example, the normalize function is declared as "normalize" and "i_normalize", the former will return a new normalized vector, the latter will normalize the vector in its place. So any function with "i_" in front of the function name will do the changes in place without returning a new vector.
+Inside the vector class most functions have two declartion, regular function name and with a "i_" in front of it. For example, the normalize function is declared as "normalize" and "i_normalize", the former will return a new normalized vector, the latter will normalize the vector in its place. So any function with "i_" in front of the function name will do the changes in place without returning a new vector.
 
 Example:
 	
@@ -127,7 +127,7 @@ Example:
 
 	vectorA = vector.Vector(3, data[2.0, 4.0, 8.0])
 
-	# Till will clone vectorA to vectorB
+	# This will clone vectorA to vectorB
 	vectorB = vectorA.clone()
 
 	# Normalize vectorA
