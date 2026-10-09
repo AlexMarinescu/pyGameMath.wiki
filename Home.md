@@ -1,5 +1,10 @@
-![Logo](https://raw.github.com/AlexMarinescu/pyGameMath/master/data/pyGameMathLogo.png)
+# pyGameMath · gem
 
-***
+Pure-Python graphics and computational mathematics by Alex Marinescu. The current repository documentation is canonical; historical Wiki class pages remain available for reference.
 
-pyGameMath is a mathematics library that first started as basic 4x4 matrix and 3D vector classes for use in OpenGL related project. This library was expanded and improved to be used in Graphics and Physics Development. For a list of features the README file will give a detailed overview. This wiki will have separate pages for each individual class like Vector, Matrix, Quaternion, etc. 
+- [Documentation home](https://github.com/AlexMarinescu/pyGameMath/blob/master/docs/index.md)
+- [Installation](https://github.com/AlexMarinescu/pyGameMath/blob/master/docs/getting-started/installation.md)
+- [API reference](https://github.com/AlexMarinescu/pyGameMath/blob/master/docs/api/index.md)
+- [Visual gallery](https://github.com/AlexMarinescu/pyGameMath/blob/master/docs/examples/index.md)
+
+[Wiki home](Home) · [Historical notes](Historical-and-Legacy-Notes)
